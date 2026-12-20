@@ -7,5 +7,6 @@ Senior full-stack engineer. I build web products end to end: TypeScript on the f
 | | |
 |---|---|
 | [apartment-review](https://github.com/tom-leon/apartment-review) | Rate a place you've rented so the next tenant knows what it's really like. Vue 3 + TypeScript, FastAPI + Postgres, Pulumi, CI for both halves. |
+| [MEV-sandwich-bot](https://github.com/tom-leon/MEV-sandwich-bot) | Watches Ethereum's pending trades for Uniswap V2 buys and works out the most profitable sandwich around each one. Learning project: dry-run only, it logs what it would do and sends nothing. Rust + alloy. |
 | [doggo-reader](https://github.com/tom-leon/doggo-reader) | Chrome extension that summarises the page you're on, with its Express + OpenAI backend. On the Chrome Web Store. |
 | [league-of-legends-history](https://github.com/tom-leon/league-of-legends-history) | ARAM match history for OCE players. React + Redux Toolkit client, Express proxy for the Riot API. TypeScript end to end. |
