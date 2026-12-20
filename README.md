@@ -4,7 +4,7 @@ Senior full-stack engineer. I build web products end to end: TypeScript on the f
 
 ## Projects
 
-### [apartment-review](https://github.com/tom-leon/apartment-review)
+### [Dear Next Tenant](https://github.com/tom-leon/apartment-review)
 
 Rate a place you've rented, for the next tenant.
 
